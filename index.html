@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sistema de Chamados</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Sistema de Chamados</h1>
+
+        <form id="formChamado">
+
+            <input
+                type="text"
+                id="titulo"
+                placeholder="Título do chamado"
+                required
+            >
+
+            <textarea
+                id="descricao"
+                placeholder="Descrição do problema"
+                required
+            ></textarea>
+
+            <button type="submit">
+                Abrir chamado
+            </button>
+
+        </form>
+
+        <h2>Chamados</h2>
+
+        <div id="listaChamados"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
